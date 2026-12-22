@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 2 | 16 |
-| 90d | 2026-09-22 | 0 | 0 | 2 | 0 | 2 | 16 |
-| last180d | 2026-06-24 | 0 | 0 | 2 | 2 | 2 | 17 |
-| 360d | 2025-12-26 | 0 | 0 | 2 | 4 | 2 | 23 |
-| last720d | 2024-12-31 | 0 | 0 | 3 | 17 | 2 | 23 |
+| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 2 | 0 | 2 | 16 |
+| 90d | 2026-09-23 | 0 | 0 | 2 | 0 | 2 | 16 |
+| last180d | 2026-06-25 | 0 | 0 | 2 | 2 | 2 | 17 |
+| 360d | 2025-12-27 | 0 | 0 | 2 | 4 | 2 | 23 |
+| last720d | 2025-01-01 | 0 | 0 | 3 | 17 | 2 | 23 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kramdown lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:34:52Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:13Z._
