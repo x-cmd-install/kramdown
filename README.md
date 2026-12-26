@@ -38,22 +38,22 @@ Total: **11,600** lines of code across **274** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,782 · **Forks**: 281 · **Open issues**: 600 · **Contributors**: 82
+- **Stars**: 1,782 · **Forks**: 282 · **Open issues**: 600 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 46 · **Open PRs**: 4 · **Closed issues**: 591 · **Open issues**: 9 · **Commits**: 1166
+- **Releases**: 2 · **Merged PRs**: 46 · **Open PRs**: 5 · **Closed issues**: 591 · **Open issues**: 9 · **Commits**: 1166
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 2 | 0 | 2 | 16 |
-| 90d | 2026-09-26 | 0 | 0 | 2 | 0 | 2 | 16 |
-| last180d | 2026-06-28 | 0 | 0 | 2 | 2 | 2 | 17 |
-| 360d | 2025-12-30 | 0 | 0 | 2 | 4 | 2 | 23 |
-| last720d | 2025-01-04 | 0 | 0 | 3 | 17 | 2 | 23 |
+| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 3 | 0 | 2 | 16 |
+| 90d | 2026-09-27 | 0 | 0 | 3 | 0 | 2 | 16 |
+| last180d | 2026-06-29 | 0 | 0 | 3 | 2 | 2 | 17 |
+| 360d | 2025-12-31 | 0 | 0 | 3 | 4 | 2 | 23 |
+| last720d | 2025-01-05 | 0 | 0 | 4 | 17 | 2 | 23 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kramdown lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:12:43Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:54:54Z._
