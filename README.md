@@ -38,7 +38,7 @@ Total: **11,600** lines of code across **274** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,782 · **Forks**: 282 · **Open issues**: 600 · **Contributors**: 82
+- **Stars**: 1,783 · **Forks**: 282 · **Open issues**: 600 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **11,600** lines of code across **274** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 5 | 0 | 2 | 7 |
-| 90d | 2026-10-01 | 0 | 0 | 5 | 0 | 2 | 16 |
-| last180d | 2026-07-03 | 0 | 0 | 5 | 2 | 2 | 17 |
-| 360d | 2026-01-04 | 0 | 0 | 5 | 4 | 2 | 23 |
-| last720d | 2025-01-09 | 0 | 0 | 6 | 17 | 2 | 23 |
+| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 5 | 0 | 2 | 7 |
+| 90d | 2026-10-02 | 0 | 0 | 5 | 0 | 2 | 16 |
+| last180d | 2026-07-04 | 0 | 0 | 5 | 2 | 2 | 17 |
+| 360d | 2026-01-05 | 0 | 0 | 5 | 4 | 2 | 23 |
+| last720d | 2025-01-10 | 0 | 0 | 6 | 17 | 2 | 23 |
 
 ## Release assets
 
@@ -61,6 +61,10 @@ Total: **11,600** lines of code across **274** files in the top 5 languages.
 |-------|-----:|--------|
 | [kramdown-1.5.0.tgz](https://github.com/gettalong/kramdown/releases/download/REL_1_5_0/kramdown-1.5.0.tgz) | 229.2 KiB | `native/unknown` |
 | [kramdown-1.5.0.zip](https://github.com/gettalong/kramdown/releases/download/REL_1_5_0/kramdown-1.5.0.zip) | 387.4 KiB | `other` |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/kramdown). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -71,4 +75,4 @@ Install metadata for kramdown lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:54Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:30:57Z._
